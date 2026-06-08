@@ -1,6 +1,4 @@
-Good addition. For a project README, that dataset provenance is important. I'd revise the **Dataset Description** section to explicitly mention it.
 
----
 
 # Sunscreen & Shampoo Formulation Analysis
 
